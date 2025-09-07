@@ -8,7 +8,8 @@ const Navbar = () => {
       <h1>Navbar</h1>
       <div className='flex gap-10'>
        <Link href='/'>Home</Link>
-       <Link href='about'>ABOUT</Link>
+       <Link href='/about'>ABOUT</Link>
+       <Link href='/posts'>POSTS</Link>
       </div>
     </div>
   )
